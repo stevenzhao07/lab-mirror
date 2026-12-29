@@ -1,0 +1,9 @@
+LGD Lab wall - infrastructure mirror
+source_url: https://medxpert.cn/lab/
+captured_utc: 2026-12-29T00:34:18Z
+bytes: 448857
+sha256: 893878ebba4a2e15ac78162db6ac4e709c3c32f2db43d02a777274afb2794020
+body_file: wall.html (byte-identical copy, no regeneration, no edits)
+what_this_is: a second host for the same bytes, so that one account losing a bucket does not erase the page.
+what_this_is_not: not an independent source. medxpert.cn/lab/ is the registry of record; if the two differ, medxpert.cn wins and this copy is stale.
+third_party_criterion: unmet, and unchanged by this mirror.
